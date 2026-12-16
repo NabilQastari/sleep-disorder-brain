@@ -6,3 +6,9 @@
 - Menginisialisasi dua repository terpisah:
   - Repo 1 (`sleep-disorder-classifier`) di root `Project UAS` dengan `brain/` masuk ke `.gitignore`.
   - Repo 2 (`sleep-disorder-brain`) di subfolder `Project UAS/brain` untuk catatan, progres, dan memori proyek.
+
+## 2026-12-16 — Pipeline Inti & Baseline Benchmark (Tugas 1 & 2 Awal)
+- Mengunduh dataset publik `Sleep_health_and_lifestyle_dataset.csv` (`374` baris, `13` kolom; `None: 219`, `Sleep Apnea: 78`, `Insomnia: 77`).
+- Menemukan dan menangani poin pembersihan data penting: `Person ID` dihapus, literal `"None"` dipertahankan agar tidak terbaca `NaN`, `"Normal Weight"` disatukan ke `"Normal"` pada `BMI Category`, `Blood Pressure` dipecah menjadi `Systolic_BP` & `Diastolic_BP`, dan audit profil duplikat dicatat (`132` profil unik dari `374` baris).
+- Membangun modul `src/` (`preprocess.py`, `models.py`, `train_and_evaluate.py`, `predict.py`) + `notebooks/01_eda_and_modeling.ipynb` dengan mode `--tune` siap dijalankan Anggota 2.
+- Hasil baseline (80/20 stratified split): **SVM (RBF)** unggul pada Test Accuracy `0.9733` (Macro F1 `0.9566`, ROC-AUC `0.9949`), diikuti **Random Forest** (`0.9467`), **Logistic Regression** (`0.9467`, CV Accuracy tertinggi `0.8962`), dan **MLP Neural Network** (`0.9200`).
