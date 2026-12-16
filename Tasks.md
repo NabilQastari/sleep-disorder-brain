@@ -3,7 +3,7 @@
 ## Hari 1 — Setup & Paralel Start
 - [x] Buat folder `Project UAS` & struktur dual-repo (`sleep-disorder-classifier` + `sleep-disorder-brain`)
 - [x] **Anggota 1:** Unduh dataset publik *Sleep Health and Lifestyle Dataset* ke `data/` & bangun pipeline EDA + preprocessing + baseline model (`src/` & `notebooks/01_eda_and_modeling.ipynb`)
-- [ ] **Anggota 3:** Kumpulkan & rangkum minimal 5 paper jurnal (2024–2026) sebagai rujukan utama & mulai tulis Latar Belakang
+- [x] **Anggota 3:** Kumpulkan & rangkum minimal 5 paper jurnal (2024–2026) sebagai rujukan utama & mulai tulis Latar Belakang (draf & 5 PDF sudah ada di `latar belakang & referensi.docx` + `papernya.zip`, rangkuman tersimpan di `brain/References.md`)
 - [ ] **Anggota 4:** Siapkan draf kerangka Flowchart Model & Penjelasan Pipeline (sudah ada referensi visual awal di `outputs/pipeline_flowchart.png`)
 - [ ] **Anggota 5:** Siapkan template Laporan Akhir & kerangka Slide Presentasi (PPT)
 
