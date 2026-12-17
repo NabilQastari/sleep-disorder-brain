@@ -24,3 +24,11 @@
 - Hasil `train_and_evaluate.py --tune`: **Random Forest** unggul di Test Set (`0.9333` Acc, `0.9009` Macro F1), diikuti **SVM (RBF)** (`0.9200` Acc, ROC-AUC tertinggi `0.9560`), **Logistic Regression** (`0.9067` Acc, Rep-CV tertinggi `0.9137`), **Gradient Boosting** (`0.9067`), dan **MLP Neural Network** (`0.8667`). Pada audit duplikat (`132` profil unik), model linear/margin (`LogReg 0.719`, `SVM 0.703`) lebih tahan generalisasi dibanding model berbasis pohon (`RF/GB 0.614`).
 - Core sudah matang dan siap diserahkan ke Anggota 2 untuk pembuatan tampilan web demo.
 - Revisi rincian peran di `00 - Overview.md` & `Tasks.md`: pencarian dataset publik dicatat pada anggota lain (Anggota 3 bersama riset literatur), sedangkan Anggota 1 fokus mulai dari audit/pembersihan data hingga pemodelan, pengujian, dan modul inferensi.
+
+## 2026-12-17 — Implementasi Web Demo Clinical Screening (Anggota 2)
+- Menambahkan `streamlit>=1.35.0` ke `requirements.txt` dan menginstal dependency tanpa menyentuh file core ML (`src/preprocess.py`, `src/models.py`, `src/train_and_evaluate.py`, `outputs/best_model.joblib`).
+- Membangun aplikasi web demo `app.py` (Streamlit) bergaya *clinical screening* dengan 2 tab utama:
+  - **Tab 1 — Screening Simulator:** 5 tombol *Quick Preset* dari `DEMO_PATIENTS`, form input terstruktur (Demografi, Kebiasaan Tidur & Gaya Hidup, Pengukuran Fisiologis) berbasis `get_web_form_schema()`, panel hasil prediksi kelas risiko via `predict_patient()`, bar probabilitas 3 kelas (`None`, `Insomnia`, `Sleep Apnea`), indikator faktor risiko klinis, serta *medical disclaimer*.
+  - **Tab 2 — Model Insights & Evaluation:** Ringkasan KPI dan tabel metrik 5 model dari `outputs/metrics_summary.csv` serta seluruh visualisasi evaluasi (`pipeline_flowchart.png`, `model_comparison.png`, `confusion_matrices.png`, `feature_importance.png`, `dedup_sensitivity.png`, `ablation_study.png`) lengkap dengan narasi presentasi.
+- Memperbarui `README.md` dengan dokumentasi `app.py` dan perintah menjalankan web app (`streamlit run app.py`).
+- Lulus verifikasi otomatis `AppTest` (render awal, seluruh 5 preset pasien identik dengan `outputs/demo_predictions.json`, uji input manual, 0 warning aset hilang) serta uji startup & health check server Streamlit nyata (`/_stcore/health -> ok`).

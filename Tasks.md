@@ -9,7 +9,7 @@
 
 ## Track Web Demo, Dokumen, Laporan & PPT (Anggota 2–5)
 - [x] **Anggota 3:** Susun Latar Belakang, ringkasan penelitian terdahulu, dan Daftar Pustaka 5 jurnal Q1 (2024–2026) (`misc/latar belakang dan referensi.docx` + `misc/paper gangguan tidur.zip`)
-- [ ] **Anggota 2:** Buat tampilan Web Demo (Streamlit / Gradio) yang memanggil `src/predict.py` (`predict_patient()` & `get_web_form_schema()`), serta bantu dokumentasi alur sistem/flowchart
+- [x] **Anggota 2:** Buat tampilan Web Demo (Streamlit / Gradio) yang memanggil `src/predict.py` (`predict_patient()` & `get_web_form_schema()`), serta bantu dokumentasi alur sistem/flowchart
 - [ ] **Anggota 4:** Susun **Hasil Evaluasi dan Pembahasan** lengkap dari `outputs/` (5 model tuned, confusion matrix, feature importance, uji duplikat 374 vs 132, & studi ablasi fitur)
 - [ ] **Anggota 5:** Kompilasi **Laporan Akhir** (isi Nama, NIM, & Rincian Peran 5 anggota) dan susun **Slide Presentasi (PPT)**
 - [ ] **Seluruh Tim:** Review kesesuaian angka kode–laporan–PPT, uji demo web, dan gladi resik presentasi
