@@ -4,24 +4,29 @@
 - **Nama Proyek:** Sleep Disorder Classifier
 - **Tema:** Kesehatan (*Sleep Health & Lifestyle*)
 - **Target Klasifikasi:** Multi-kelas (`None`, `Insomnia`, `Sleep Apnea`)
-- **Dataset Publik:** *Sleep Health and Lifestyle Dataset* (Kaggle — tidak memakai folder `Dataset/` praktikum)
+- **Dataset Publik:** *Sleep Health and Lifestyle Dataset* (Kaggle — 374 sampel, 13 kolom; tidak memakai folder `Dataset/` praktikum)
 - **Repo 1 (Code):** `https://github.com/NabilQastari/sleep-disorder-classifier`
 - **Repo 2 (Brain):** `https://github.com/NabilQastari/sleep-disorder-brain` (dipasang sebagai subfolder `brain/` dan di-ignore oleh Repo 1)
 
 ## 2. Arsitektur Model & Pipeline
-1. **Preprocessing:** Audit duplikat & missing value (`NaN` pada `Sleep Disorder` -> `None`), pemisahan `Blood Pressure` menjadi `Systolic` dan `Diastolic`, encoding fitur kategorikal (`Gender`, `Occupation`, `BMI Category`), stratified train-test split, dan `StandardScaler`.
+1. **Preprocessing:** Audit duplikat & missing value (`NaN` pada `Sleep Disorder` -> `None`), pemisahan `Blood Pressure` menjadi `Systolic_BP` dan `Diastolic_BP`, normalisasi `BMI Category` (`Normal Weight` -> `Normal`), target encoding (`0, 1, 2`), stratified train-test split (80:20), dan `ColumnTransformer` (`StandardScaler` + `OneHotEncoder`).
 2. **Model ML & Pembanding Neural Network:**
    - Logistic Regression (baseline linear)
    - Random Forest Classifier (ensemble + feature importance)
-   - Support Vector Machine / SVM
+   - Support Vector Machine (`SVC` RBF)
    - Multi-Layer Perceptron (`MLPClassifier`) sebagai pembanding neural network
-3. **Evaluasi:** Accuracy, Precision, Recall, F1-Score (Macro & Weighted), ROC-AUC, Stratified K-Fold CV, Confusion Matrix, dan Feature Importance.
+3. **Pengujian & Evaluasi:** Accuracy, Macro Precision/Recall/F1, Weighted F1, ROC-AUC (OvR), Stratified K-Fold CV, Confusion Matrix, Feature Importance, serta rencana pengujian lanjutan (tuning, studi ablasi fitur, dan audit sensitivitas profil duplikat).
 
-## 3. Pembagian Peran Tim (5 Orang — Efisiensi < 5 Hari)
-- **Klaster Inti Teknis (Tugas 1 & 2):**
-  - **Anggota 1 (Inti / Core Builder):** Penentuan tema & dataset publik, EDA & preprocessing, perancangan kode pipeline & model ML utama.
-  - **Anggota 2 (Pengujian / Device Kuat):** Eksekusi training berat, hyperparameter tuning, cross-validation, pengujian komparasi seluruh model, dan ekspor grafik hasil.
-- **Klaster Dokumentasi, Analisis & Presentasi (3 Tugas Terakhir — Kolaborasi Anggota 3–5):**
-  - **Anggota 3:** Penanggung jawab utama Latar Belakang & Daftar Rujukan (minimal 5 paper jurnal 2024–2026).
-  - **Anggota 4:** Penanggung jawab utama Flowchart Model, Penjelasan Pipeline Model, serta Hasil Evaluasi & Pembahasan.
-  - **Anggota 5:** Penanggung jawab utama kompilasi Laporan Akhir (termasuk rincian peran anggota) dan Slide Presentasi (PPT) + koordinasi demo.
+## 3. Pembagian Peran Tim (5 Orang — Rencana Terbaru)
+Seluruh pekerjaan teknis (kode, pemodelan, pengujian, visualisasi) ditangani terpusat oleh **Anggota 1** agar cepat dan bebas hambatan, sementara **Anggota 2–5** fokus penuh pada dokumen, laporan, rujukan, pembahasan, dan presentasi (PPT):
+
+- **Anggota 1 *(Technical Lead — End-to-End ML & Testing)*:**
+  Dataset publik, EDA & preprocessing, perancangan kode pipeline, pelatihan & hyperparameter tuning 4 model, pengujian lanjutan (ablasi fitur, sensitivitas duplikat, skenario demo), ekspor grafik evaluasi & flowchart, serta menjaga repositori GitHub.
+- **Anggota 2 *(Pipeline & Flowchart Documentation)*:**
+  Menyusun penjelasan tertulis **Flowchart Model** dan **Penjelasan Pipeline Model** secara terstruktur berdasarkan arsitektur kode dan visualisasi dari Anggota 1.
+- **Anggota 3 *(Literature Review & Background)*:**
+  Mencari & merangkum 5 paper jurnal internasional (2024–2026), menyusun **Latar Belakang**, tabel **Penelitian Terdahulu**, dan **Daftar Pustaka** *(draf terbaru ada di `misc/latar belakang dan referensi.docx`)*.
+- **Anggota 4 *(Evaluation Analysis & Discussion)*:**
+  Menyusun bagian **Hasil Evaluasi dan Pembahasan** (interpretasi metrik, confusion matrix, feature importance, hasil tuning/ablasi, serta perbandingan konteks terhadap 5 jurnal rujukan).
+- **Anggota 5 *(Final Report & Presentation Lead)*:**
+  Menggabungkan seluruh bagian menjadi **Laporan Akhir** (`.docx`/`.pdf`, termasuk rincian peran 5 anggota), menyusun **Slide Presentasi (PPT)**, serta mengoordinasikan alur presentasi & demo tim.

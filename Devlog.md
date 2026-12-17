@@ -15,3 +15,8 @@
 - Memperbarui `notebooks/01_eda_and_modeling.ipynb` agar otomatis `git clone` / `git pull` repo saat dijalankan di Google Colab (`IN_COLAB` detection), menampilkan seluruh grafik di output cell, dan menyediakan ekspor `sleep_disorder_outputs.zip` khusus Colab.
 - Memverifikasi draf `latar belakang & referensi.docx` beserta 5 PDF asli dalam `papernya.zip` (terbitan 2024–2025: Khansa & Fatah, Maulidah & Hidayati, Fitriyani dkk., Misriati & Aryanti, Ni'mah & Kurniawan). Rangkuman terverifikasi (termasuk melengkapi jumlah data 374 pada paper #1 & #4 serta catatan Vol 2 No 10 pada paper #1) disimpan di `brain/References.md`.
 - Menambahkan `*.docx` dan `*.zip` ke `.gitignore` Repo 1 agar repository kode tetap bersih dan profesional.
+
+## 2026-12-17 — Pembaruan Rencana Tim, Folder `misc/`, & Upgrade Referensi Q1
+- Mengubah pembagian kerja tim: seluruh pekerjaan teknis (pipeline, tuning, pengujian lanjutan, visualisasi) ditangani terpusat oleh **Anggota 1**, sementara **Anggota 2–5** fokus pada penyusunan dokumen (pipeline/flowchart, latar belakang & rujukan, pembahasan, laporan akhir, dan PPT).
+- Menambahkan folder lokal `misc/` ke `.gitignore` Repo 1.
+- Memverifikasi pembaruan dokumen di `misc/latar belakang dan referensi.docx` dan `misc/paper gangguan tidur.zip`: tim memperbarui rujukan utama menjadi 5 jurnal internasional Q1 (2024–2026): Liu et al. (2024), Dai et al. (2024), Talukder et al. (2024), Park et al. (2025), dan Thapa et al. (2026). Ringkasan diperbarui di `brain/References.md`.

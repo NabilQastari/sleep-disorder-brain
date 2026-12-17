@@ -1,21 +1,22 @@
-# Daftar Rujukan Utama (5 Paper Jurnal 2024–2025)
+# Daftar Rujukan Utama (5 Paper Jurnal 2024–2026)
 
-Ringkasan terverifikasi dari 5 PDF jurnal di `papernya.zip` dan draf `latar belakang & referensi.docx` (disusun Anggota 3–5, diverifikasi terhadap isi PDF asli).
+Sumber terbaru terverifikasi dari `misc/latar belakang dan referensi.docx` dan 5 PDF internasional di `misc/paper gangguan tidur.zip`.
+*(Catatan: versi sebelumnya `latar belakang & referensi.docx` + `papernya.zip` memakai 5 jurnal Indonesia 2024–2025; tim memperbarui rujukan utama ke 5 jurnal internasional bereputasi 2024–2026 berikut.)*
 
 ## Tabel Pembanding Literatur
 
-| No. | Penulis & Tahun | Jurnal | Dataset & Jumlah Data | Model / Metode | Hasil Utama |
+| No. | Penulis & Tahun | Jurnal | Dataset / Jumlah Data | Model / Metode | Hasil Utama |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | N. Khansa & Z. Fatah (2024) | *Gudang Jurnal Multidisiplin Ilmu (GJMI)*, Vol. 2, No. 10 (DOI: `v2i11.1037`), pp. 76–81 | *Sleep Health and Lifestyle Dataset* (Kaggle), **374 data, 13 atribut** | Naïve Bayes, SVM, Neural Network (CRISP-DM + Cross Validation) | Neural Network terbaik: akurasi **93,08%** |
-| 2 | M. Maulidah & N. Hidayati (2024) | *CONTEN: Computer and Network Technology*, Vol. 4, No. 1, pp. 81–86 | *Sleep Health and Lifestyle Dataset*, **359 responden** | Random Forest, SVM, Logistic Regression, KNN, Gradient Boosting, Decision Tree | Gradient Boosting terbaik: akurasi **91%**; RF & SVM masing-masing **88%** |
-| 3 | D. Fitriyani, M. Amelia, & S. S. Yuliana (2025) | *JAPTIKA*, Vol. 1, No. 1, pp. 21–26 | *Sleep Health and Lifestyle Dataset* (Kaggle), **374 data** | Random Forest | Akurasi **84%** |
-| 4 | T. Misriati & R. Aryanti (2025) | *Jurnal Teknoinfo*, Vol. 19, No. 2, pp. 128–136 | *Sleep Health and Lifestyle Dataset*, **374 record, 13 atribut** | Random Forest, Neural Network, Naïve Bayes, KNN, SVM, Logistic Regression (± SMOTE) | NN + SMOTE: akurasi **92,00%**, F1 **91,91%**; RF + SMOTE: F1 **93,18%** |
-| 5 | L. M. Ni’mah & D. Kurniawan (2025) | *BITS*, Vol. 7, No. 3, pp. 1717–1729 | *Sleep Health and Lifestyle Dataset* (Kaggle), **374 responden, 13 fitur** | Random Forest (+ feature importance & Streamlit) | Akurasi **91%**, weighted F1-score **0,90** |
+| 1 | K. Liu et al. (2024) | *Frontiers in Big Data*, Vol. 7, Art. 1353469 | Data klinis **439 pasien** yang menjalani PSG | XGBoost, Logistic Regression, SVM, LightGBM, Random Forest | LightGBM unggul pada pemodelan tingkat keparahan OSA; Random Forest terbaik pada klasifikasi biner. |
+| 2 | R. Dai et al. (2024) | *Scientific Reports*, Vol. 14, Art. 19756 | Data klinis **610 pasien** yang menjalani PSG | Logistic Regression, ANN, Naïve Bayes, SVM, Random Forest, Decision Tree | ANN memperoleh AUROC **80,4%**, akurasi **69,9%**, F1-score **65,9%** pada validasi. |
+| 3 | A. Talukder et al. (2024) | *Computers in Biology and Medicine*, Vol. 178, Art. 108777 | Dataset klinis dan PSG (*OSApredictor*) | 8 algoritma ML termasuk XGBoost | XGBoost model terbaik; akurasi keseluruhan sekitar **66%**. |
+| 4 | J.-Y. Park et al. (2025) | *Journal of Clinical Sleep Medicine*, Vol. 21, No. 5, pp. 843–854 | **748 peserta** awal; **426 peserta** setelah *undersampling* | CNN untuk foto kraniofasial + model ML dengan kuesioner | Logistic Regression memperoleh AUROC **97,2%** dan akurasi **91,9%**. |
+| 5 | R. Thapa et al. (2026) | *Nature Medicine*, Vol. 32, pp. 752–762 | **>585.000 jam PSG** dari sekitar **65.000 peserta** | *SleepFM* (multimodal foundation model, contrastive learning) | Akurasi **0,69** (tingkat keparahan) dan **0,87** (keberadaan *sleep apnea*). |
 
 ## Daftar Pustaka (Format IEEE)
 
-1. N. Khansa and Z. Fatah, “Analisis Perbandingan Algoritma Machine Learning Dalam Klasifikasi Gangguan Tidur,” *Gudang Jurnal Multidisiplin Ilmu*, vol. 2, no. 10, pp. 76–81, 2024, doi: `10.59435/gjmi.v2i11.1037`. *(Catatan: header PDF tertulis Nomor 10 November 2024, sedangkan kode DOI tercatat `v2i11`.)*
-2. M. Maulidah and N. Hidayati, “Prediksi Kesehatan Tidur dan Gaya Hidup Menggunakan Machine Learning,” *CONTEN: Computer and Network Technology*, vol. 4, no. 1, pp. 81–86, 2024, doi: `10.31294/conten.v4i1.4918`.
-3. D. Fitriyani, M. Amelia, and S. S. Yuliana, “Penerapan Algoritma Random Forest Untuk Klasifikasi Gangguan Tidur Berdasarkan Pola Kehidupan Sehari-hari,” *Jurnal Aplikasi Informatika dan Multimedia*, vol. 1, no. 1, pp. 21–26, 2025, doi: `10.64878/japtika.v1i1.82`.
-4. T. Misriati and R. Aryanti, “Optimasi Klasifikasi Gangguan Tidur pada Dataset Tidak Seimbang Menggunakan SMOTE dan Algoritma Machine Learning,” *Jurnal Teknoinfo*, vol. 19, no. 2, pp. 128–136, 2025, doi: `10.33365/teknoinfo.v19i2.295`.
-5. L. M. Ni’mah and D. Kurniawan, “Model Klasifikasi Cerdas Gangguan Tidur Berbasis Machine Learning Random Forest pada Data Kesehatan dan Perilaku Harian,” *Building of Informatics, Technology and Science (BITS)*, vol. 7, no. 3, pp. 1717–1729, 2025, doi: `10.47065/bits.v7i3.8631`.
+1. K. Liu, S. Geng, P. Shen, L. Zhao, P. Zhou, and W. Liu, “Development and application of a machine learning-based predictive model for obstructive sleep apnea screening,” *Frontiers in Big Data*, vol. 7, Art. no. 1353469, 2024, doi: `10.3389/fdata.2024.1353469`.
+2. R. Dai, K. Yang, J. Zhuang, et al., “Enhanced machine learning approaches for OSA patient screening: model development and validation study,” *Scientific Reports*, vol. 14, Art. no. 19756, 2024, doi: `10.1038/s41598-024-70647-5`.
+3. A. Talukder, Y. Li, D. Yeung, M. Shi, D. M. Umbach, Z. Fan, and L. Li, “OSApredictor: A tool for prediction of moderate to severe obstructive sleep apnea-hypopnea using readily available patient characteristics,” *Computers in Biology and Medicine*, vol. 178, Art. no. 108777, 2024, doi: `10.1016/j.compbiomed.2024.108777`.
+4. J.-Y. Park, H.-R. Shin, M. H. Kim, et al., “A novel machine learning model for screening the risk of obstructive sleep apnea using craniofacial photography with questionnaires,” *Journal of Clinical Sleep Medicine*, vol. 21, no. 5, pp. 843–854, 2025, doi: `10.5664/jcsm.11560`.
+5. R. Thapa, M. R. Kjaer, B. He, et al., “A multimodal sleep foundation model for disease prediction,” *Nature Medicine*, vol. 32, pp. 752–762, 2026, doi: `10.1038/s41591-025-04133-4`.
