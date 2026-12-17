@@ -22,11 +22,11 @@
 Seluruh pekerjaan teknis inti ditangani terpusat oleh **Anggota 1** hingga matang sebelum diserahkan ke **Anggota 2** untuk pembuatan tampilan web demo (Streamlit/Gradio), sementara **Anggota 3–5** fokus pada dokumen, laporan, dan presentasi (PPT):
 
 - **Anggota 1 *(Core ML Lead — End-to-End)*:**
-  Dataset publik, EDA & preprocessing, pipeline & tuning 5 model, Repeated CV, studi ablasi fitur, audit sensitivitas duplikat, ekspor grafik & flowchart, serta menyiapkan kontrak inferensi (`src/predict.py`).
+  Audit & pembersihan dataset publik, EDA & preprocessing, pipeline & tuning 5 model, Repeated CV, studi ablasi fitur, audit sensitivitas duplikat, ekspor grafik & flowchart, serta menyiapkan kontrak inferensi (`src/predict.py`).
 - **Anggota 2 *(Web UI & Pipeline Documentation)*:**
   Membangun tampilan web demo (Streamlit/Gradio) menggunakan `predict_patient()` & `get_web_form_schema()`, serta membantu dokumentasi alur sistem/flowchart.
-- **Anggota 3 *(Literature Review & Background)*:**
-  Mencari & merangkum 5 paper jurnal internasional Q1 (2024–2026), menyusun **Latar Belakang**, tabel **Penelitian Terdahulu**, dan **Daftar Pustaka** *(draf ada di `misc/latar belakang dan referensi.docx`)*.
+- **Anggota 3 *(Dataset Sourcing, Literature Review & Background)*:**
+  Mencari dan menyediakan dataset publik (*Sleep Health and Lifestyle Dataset*), mencari & merangkum 5 paper jurnal internasional Q1 (2024–2026), serta menyusun **Latar Belakang**, tabel **Penelitian Terdahulu**, dan **Daftar Pustaka** *(draf ada di `misc/latar belakang dan referensi.docx`)*.
 - **Anggota 4 *(Evaluation Analysis & Discussion)*:**
   Menyusun bagian **Hasil Evaluasi dan Pembahasan** (interpretasi metrik 5 model, confusion matrix, zero false negative terhadap kelas Normal pada 4 model ML, feature importance, hasil ablasi & sensitivitas duplikat 374 vs 132, serta perbandingan konteks 5 jurnal).
 - **Anggota 5 *(Final Report & Presentation Lead)*:**
