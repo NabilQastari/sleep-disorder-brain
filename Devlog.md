@@ -39,3 +39,4 @@
 ## 2026-12-21 — Finalisasi Dokumen Laporan Akhir
 - Memeriksa draf tim `misc/laporan tes.docx` dan menghasilkan dokumen laporan terstruktur `misc/Laporan_Final_Sleep_Disorder_Classifier.docx` serta `misc/Laporan_Final_Sleep_Disorder_Classifier.pdf` (`14` halaman, A4, Times New Roman, nomor halaman).
 - Perbaikan yang diterapkan: menghapus 2 catatan instruksi reviewer AI yang tertinggal, menambahkan **Tabel 4** berisi hasil validasi silang *5-Fold CV* & *Repeated CV 5×5 (Mean ± Std)* terverifikasi dari `outputs/metrics_summary.csv`, menyeragamkan penomoran Bab 1–8 dan Tabel 1–9, memperbaiki rujukan silang (`Subbab 4.3`) serta typo tanda baca, dan mengisi `-` sementara untuk peran Caisar Rabin Subarto (cover & NIM menyusul).
+- Memperbarui desain `outputs/pipeline_flowchart.png` di `src/train_and_evaluate.py` menjadi kartu solid tanpa border, lalu menyinkronkan ulang laporan final (`.docx`/`.pdf`) dan paket ZIP tim.
