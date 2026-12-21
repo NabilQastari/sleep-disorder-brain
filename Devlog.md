@@ -35,3 +35,7 @@
 - Review & integrasi lokal (Anggota 1): menambahkan `jinja2>=3.1.0` ke `requirements.txt` dan fallback aman pada `metrics_df.style` di `app.py` agar rendering tabel Tab 2 berjalan mulus di lingkungan instalasi bersih, lalu memverifikasi ulang `AppTest` (lulus seluruh 5 preset + input manual).
 - Menyusun paket bahan siap pakai untuk Anggota 3–5 di `brain/Report_and_PPT_Kit.md` (dan salinan lokal di `misc/Bahan_Laporan_dan_PPT.md`) berisi narasi pipeline, tabel evaluasi lengkap, interpretasi confusion matrix/feature importance/duplikat/ablasi, kaitan 5 jurnal Q1, rincian peran 5 anggota, dan kerangka 11 slide PPT.
 - Menyiapkan 1 paket arsip `misc/Paket_Bahan_Laporan_dan_PPT_Sleep_Disorder.zip` (17,09 MB) dan menyusun dokumen master `brain/konteks project.md` yang merangkum keseluruhan proyek dari awal hingga status terkini.
+
+## 2026-12-21 — Finalisasi Dokumen Laporan Akhir
+- Memeriksa draf tim `misc/laporan tes.docx` dan menghasilkan dokumen laporan terstruktur `misc/Laporan_Final_Sleep_Disorder_Classifier.docx` serta `misc/Laporan_Final_Sleep_Disorder_Classifier.pdf` (`14` halaman, A4, Times New Roman, nomor halaman).
+- Perbaikan yang diterapkan: menghapus 2 catatan instruksi reviewer AI yang tertinggal, menambahkan **Tabel 4** berisi hasil validasi silang *5-Fold CV* & *Repeated CV 5×5 (Mean ± Std)* terverifikasi dari `outputs/metrics_summary.csv`, menyeragamkan penomoran Bab 1–8 dan Tabel 1–9, memperbaiki rujukan silang (`Subbab 4.3`) serta typo tanda baca, dan mengisi `-` sementara untuk peran Caisar Rabin Subarto (cover & NIM menyusul).
