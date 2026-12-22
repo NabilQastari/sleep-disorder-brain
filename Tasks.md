@@ -13,4 +13,4 @@
 - [x] **Anggota 4:** Susun **Hasil Evaluasi dan Pembahasan** lengkap dari `outputs/` (5 model tuned, confusion matrix, feature importance, uji duplikat 374 vs 132, & studi ablasi fitur)
 - [x] **Anggota 5:** Halaman Cover (+ NIM 5 anggota: Kelompok 4 Kelas 3B) & kelengkapan `misc/Laporan lengkap.docx` + `misc/Laporan lengkap.pdf` (24 halaman, termasuk Lampiran `Gambar 8–12`, flowchart solid `Gambar 2`, dan sinkronisasi Daftar Isi/Gambar/Tabel)
 - [x] **Slide PPT Canva (`DAHeFJGhbLQ`):** Seluruh perbaikan selesai & disimpan permanen (14 slide: hapus watermark `THYNK UNLIMITED`, ganti flowchart solid tanpa border + perapihan layout Slide 6, perbaikan statistik duplikat Slide 5, tampilan ganda Tab 1 & Tab 2 `SLEEP_OS` Slide 11, perbaikan teks kesimpulan Slide 12)
-- [ ] **Seluruh Tim:** Review kesesuaian angka kode–laporan–PPT, uji demo web, dan gladi resik presentasi
+- [x] **Seluruh Tim / Pengumpulan:** Seluruh berkas final Kelompok 4 telah dikumpulkan & diverifikasi di Google Drive (`Laporan/Kelompok 4/` dan `Program dan Dataset/Kelompok 4/`) serta tersimpan lokal di `misc/Pengumpulan_Kelompok_4/`

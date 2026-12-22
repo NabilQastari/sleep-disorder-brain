@@ -54,3 +54,6 @@
   - Slide 6: mengganti flowchart lama ber-border dengan `outputs/pipeline_flowchart.png` (desain kartu solid tanpa border) dan merapikan posisi judul sejajar langkah `1–4` tanpa tumpang tindih.
   - Slide 11: menampilkan tangkapan layar penuh berdampingan Web Demo `SLEEP_OS` Tab 1 (`02 // Apnea Risk`, `66.75%`) dan Tab 2 (`MODEL_INSIGHTS.LOG` + flowchart solid).
   - Slide 12: memperbaiki kesalahan salin pada poin `Random Forest terbaik` menjadi `Akurasi uji 93,33%, Macro F1 0,9009, dan Weighted F1 0,9342 pada 75 data uji` serta melebarkan 3 kartu kesimpulan.
+- Menyiapkan paket pengumpulan lokal `misc/Pengumpulan_Kelompok_4/` (verifikasi OK untuk seluruh 8 berkas) dan mengunggah seluruh berkas ke Google Drive dosen (`10rZPphawatJ78QyJdZnKrgqZeApNR7Yx`):
+  - `Laporan/Kelompok 4/` (`1QvKpml3l8bltq6RvWUjMgRAzj2Vv14ep`): `Laporan_Kelompok 4.pdf`, `Laporan_Kelompok 4.docx`, `PPT_Kelompok 4.pptx`, `PPT_Kelompok 4.pdf`, `Paper_Rujukan_Kelompok 4.zip`.
+  - `Program dan Dataset/Kelompok 4/` (`1yL0zE-Xx45xA0mAGhcFz3edMkd5-oDN1`): `Notebook_Kelompok 4.ipynb` (tipe Colab), `Sleep_health_and_lifestyle_dataset.csv`, `Dataset_Kelompok 4.zip`, `Source_Code_Kelompok 4.zip`.
