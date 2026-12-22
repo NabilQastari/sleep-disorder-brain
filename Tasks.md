@@ -12,5 +12,5 @@
 - [x] **Anggota 2:** Buat tampilan Web Demo (Streamlit / Gradio) yang memanggil `src/predict.py` (`predict_patient()` & `get_web_form_schema()`), serta bantu dokumentasi alur sistem/flowchart
 - [x] **Anggota 4:** Susun **Hasil Evaluasi dan Pembahasan** lengkap dari `outputs/` (5 model tuned, confusion matrix, feature importance, uji duplikat 374 vs 132, & studi ablasi fitur)
 - [x] **Anggota 5:** Halaman Cover (+ NIM 5 anggota: Kelompok 4 Kelas 3B) & kelengkapan `misc/Laporan lengkap.docx` + `misc/Laporan lengkap.pdf` (24 halaman, termasuk Lampiran `Gambar 8–12`, flowchart solid `Gambar 2`, dan sinkronisasi Daftar Isi/Gambar/Tabel)
-- [ ] **Slide PPT Canva (`DAHeFJGhbLQ`):** Tunggu izin akses edit Canva / koneksi akun Canva di Plugins Manager (atau ekspor `.pptx` ke `misc/`), lalu sinkronkan flowchart solid terbaru dan lengkapi slide
+- [x] **Slide PPT Canva (`DAHeFJGhbLQ`):** Seluruh perbaikan selesai & disimpan permanen (14 slide: hapus watermark `THYNK UNLIMITED`, ganti flowchart solid tanpa border + perapihan layout Slide 6, perbaikan statistik duplikat Slide 5, tampilan ganda Tab 1 & Tab 2 `SLEEP_OS` Slide 11, perbaikan teks kesimpulan Slide 12)
 - [ ] **Seluruh Tim:** Review kesesuaian angka kode–laporan–PPT, uji demo web, dan gladi resik presentasi

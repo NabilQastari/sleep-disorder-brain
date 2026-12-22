@@ -46,4 +46,11 @@
   - Memperbaiki halaman kosong pada halaman 2 dan 6, menambahkan heading `DAFTAR GAMBAR`, mengganti `Gambar 2` menjadi `outputs/pipeline_flowchart.png` (desain kartu solid tanpa border), dan menyinkronkan ulang nomor halaman Daftar Isi (`i`), Daftar Gambar (`ii`), serta Daftar Tabel (`iii`) lewat Word COM.
   - Mengisi seluruh bagian `F. Lampiran` (`Gambar 8–12` pada halaman `18–20`) dengan screenshot terminal eksekusi autentik (`lampiran_08.png` s.d. `lampiran_10.png` dari pipeline `src.preprocess` & `outputs/`) serta tangkapan layar langsung Web Demo `SLEEP_OS` Tab 1 (`02 // Apnea Risk`, `66.75%`) dan Tab 2 (`93.33%`, `0.9009`, `0.9560`, `91.37%`), sekaligus menghapus 5 kotak placeholder instruksi.
 - Menyiapkan salinan aset visual siap pakai untuk PPT di `misc/Aset_PPT_Canva/` (`pipeline_flowchart.png`, `web_tab1_screening_simulator.png`, `web_tab2_model_insights.png`).
-- Memeriksa tautan PPT Canva `https://canva.link/5pgetjzh4un6mza` (ID desain `DAHeFJGhbLQ`), namun akses baca/edit via MCP `canva_canva:read-design` terblokir `permission_denied` karena akun Canva belum terhubung di Plugins Manager dan/atau tautan desain belum dibuka izin editnya.
+- Memeriksa tautan PPT Canva `https://canva.link/5pgetjzh4un6mza` (ID desain `DAHeFJGhbLQ`), awalnya terblokir `permission_denied`, kemudian berhasil diakses setelah izin dibuka.
+- Menyelesaikan & menyimpan permanen (`commit` transaksi `5187546899628746985`) perbaikan pada seluruh 14 slide presentasi Canva **`Sleep Disorder Classifier`** (`DAHeFJGhbLQ`):
+  - Mengganti watermark template `THYNK UNLIMITED` menjadi `KELOMPOK 4 • KELAS 3B` di Slide 1–14.
+  - Slide 2: `Members of our Group` → `Anggota Kelompok`; Slide 3: perataan kiri paragraf; Slide 4: perbaikan spasi ganda `Rujukan 5 Jurnal`; Slide 7: hapus titik berlebih; Slide 9: `TEKANAN DARAH` → `Tekanan Darah`.
+  - Slide 5: memperbaiki duplikasi angka ke-3 menjadi `132 profil fitur unik (hasil audit duplikat)`.
+  - Slide 6: mengganti flowchart lama ber-border dengan `outputs/pipeline_flowchart.png` (desain kartu solid tanpa border) dan merapikan posisi judul sejajar langkah `1–4` tanpa tumpang tindih.
+  - Slide 11: menampilkan tangkapan layar penuh berdampingan Web Demo `SLEEP_OS` Tab 1 (`02 // Apnea Risk`, `66.75%`) dan Tab 2 (`MODEL_INSIGHTS.LOG` + flowchart solid).
+  - Slide 12: memperbaiki kesalahan salin pada poin `Random Forest terbaik` menjadi `Akurasi uji 93,33%, Macro F1 0,9009, dan Weighted F1 0,9342 pada 75 data uji` serta melebarkan 3 kartu kesimpulan.
