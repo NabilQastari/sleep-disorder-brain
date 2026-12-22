@@ -11,5 +11,6 @@
 - [x] **Anggota 3:** Susun Latar Belakang, ringkasan penelitian terdahulu, dan Daftar Pustaka 5 jurnal Q1 (2024–2026) (`misc/latar belakang dan referensi.docx` + `misc/paper gangguan tidur.zip`)
 - [x] **Anggota 2:** Buat tampilan Web Demo (Streamlit / Gradio) yang memanggil `src/predict.py` (`predict_patient()` & `get_web_form_schema()`), serta bantu dokumentasi alur sistem/flowchart
 - [x] **Anggota 4:** Susun **Hasil Evaluasi dan Pembahasan** lengkap dari `outputs/` (5 model tuned, confusion matrix, feature importance, uji duplikat 374 vs 132, & studi ablasi fitur)
-- [ ] **Anggota 5:** Tambahkan halaman **Cover** (+ NIM 5 anggota, lengkapi peran Caisar Rabin Subarto bila sudah ada) pada `misc/Laporan_Final_Sleep_Disorder_Classifier.docx`, dan susun **Slide Presentasi (PPT)**
+- [x] **Anggota 5:** Halaman Cover (+ NIM 5 anggota: Kelompok 4 Kelas 3B) & kelengkapan `misc/Laporan lengkap.docx` + `misc/Laporan lengkap.pdf` (24 halaman, termasuk Lampiran `Gambar 8–12`, flowchart solid `Gambar 2`, dan sinkronisasi Daftar Isi/Gambar/Tabel)
+- [ ] **Slide PPT Canva (`DAHeFJGhbLQ`):** Tunggu izin akses edit Canva / koneksi akun Canva di Plugins Manager (atau ekspor `.pptx` ke `misc/`), lalu sinkronkan flowchart solid terbaru dan lengkapi slide
 - [ ] **Seluruh Tim:** Review kesesuaian angka kode–laporan–PPT, uji demo web, dan gladi resik presentasi
